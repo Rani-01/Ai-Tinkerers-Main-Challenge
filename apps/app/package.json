@@ -38,5 +38,9 @@
     "tailwindcss": "^4",
     "typescript": "^5",
     "vite": "^7.1.12"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.60.3",
+    "lightningcss-win32-x64-msvc": "^1.32.0"
   }
 }
